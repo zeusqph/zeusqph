@@ -30,7 +30,7 @@ I make elegantly professional **💻 Distributed Systems, 📱 iOS apps and 🌐
 <a href= "https://github.com/halfrost/Halfrost-Field/"><img src="https://img.icons8.com/material-outlined/27/000000/ball-point-pen.png"/></a>
 <a href="https://www.linkedin.com/in/zeus-hermes-quispe-p%C3%A9rez-825315344" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/material-outlined/30/000000/linkedin.png" alt="LinkedIn"/></a>
 <a href= "https://twitter.com/halffrost"><img src="https://img.icons8.com/material-outlined/30/000000/twitter.png"/></a>
-<a href= "https://halfrost.com"><img src="https://img.icons8.com/material-outlined/27/000000/geography.png"/></a>
+<a href="https://www.instagram.com/zeusgit/" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/material-outlined/30/000000/instagram-new.png" alt="Instagram"/></a>
 </p>
 
 <p  align="center">
